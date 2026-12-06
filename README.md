@@ -40,6 +40,16 @@
 
 </div>
 
+## 🎨 Open-Source Flagship: [VibeGraph](https://github.com/mohammadrehan1621/vibegraph)
+> **The Blueprint Before the Prompt — Visual Node Engine & Skill Compiler for AI Coding Agents**  
+> Stop AI coding agents from drifting or breaking working code. Wire your architecture visually and compile conflict-free AGENTS.md, .cursorrules, CLAUDE.md, and SKILL.md bundles in one click.
+
+* **5 Built-In Pipelines (78 Nodes) + Custom Studio:** Website (RQL Atelier, 26 nodes), Software (Hexagon Engine, 16 nodes), AI Agent/RAG (12 nodes), Mobile/PWA (12 nodes), and Security & DPDP Gate (12 nodes).
+* **ibegraph-mcp Server:** Connects to **Antigravity**, **Cursor**, and **Claude Code** to inspect projects, audit codebases, scaffold configs, and run real build/test gates.
+* **Open Source:** AGPLv3 + Commercial Dual-License — [Explore VibeGraph →](https://github.com/mohammadrehan1621/vibegraph)
+
+---
+
 ## 🏛️ Flagship Fleet: 33 Sovereign Desktop Workstations
 > **Native 64-bit Windows applications built in pure Rust. Zero cloud telemetry. Zero background daemons. In-RAM volatile buffers. Lifetime commercial ownership.**
 
@@ -53,12 +63,6 @@
 | **RQL PortVault™ / Hash™** | In-RAM Cryptographic Integrity & Port Lock | Air-Gap Security Operations |
 
 👉 **Commercial Catalog & Immediate Deployment:** [rehanquantlab.com/store](https://rehanquantlab.com/store) • [rehanquantlab.gumroad.com](https://rehanquantlab.gumroad.com)
-
----
-
-## 🎨 Open-Source Flagship: [VibeGraph](https://github.com/mohammadrehan1621/vibegraph)
-> **Visual Node Engine & Skill Compiler for AI Coding Agents**  
-> Wire 5 production pipelines (Website, Software, App, Content, and Automation) with `vibegraph-mcp` tool orchestration and instant Cloudflare Pages deployment.
 
 ---
 
