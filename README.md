@@ -66,6 +66,12 @@
 
 ---
 
+## 🎨 Visual AI Engineering: [VibeGraph](https://github.com/mohammadrehan1621/vibegraph)
+> **Visual Node Engine & Skill Compiler for AI Coding Agents**  
+> Wire 5 production pipelines (Website, Software, App, Content, and Automation) with `vibegraph-mcp` tool orchestration and instant Cloudflare Pages deployment.
+
+---
+
 <div align="center">
 
 ### 📬 Direct Fast-Connect & Verified Routes
