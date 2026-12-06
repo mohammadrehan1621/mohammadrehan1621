@@ -45,7 +45,7 @@
 > Stop AI coding agents from drifting or breaking working code. Wire your architecture visually and compile conflict-free AGENTS.md, .cursorrules, CLAUDE.md, and SKILL.md bundles in one click.
 
 * **5 Built-In Pipelines (78 Nodes) + Custom Studio:** Website (RQL Atelier, 26 nodes), Software (Hexagon Engine, 16 nodes), AI Agent/RAG (12 nodes), Mobile/PWA (12 nodes), and Security & DPDP Gate (12 nodes).
-* **ibegraph-mcp Server:** Connects to **Antigravity**, **Cursor**, and **Claude Code** to inspect projects, audit codebases, scaffold configs, and run real build/test gates.
+* **`vibegraph-mcp` Server:** Connects to **Antigravity**, **Cursor**, and **Claude Code** to inspect projects, audit codebases, scaffold configs, and run real build/test gates.
 * **Open Source:** AGPLv3 + Commercial Dual-License — [Explore VibeGraph →](https://github.com/mohammadrehan1621/vibegraph)
 
 ---
