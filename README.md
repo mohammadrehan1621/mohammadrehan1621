@@ -56,17 +56,7 @@
 
 ---
 
-## ⚡ Core Open-Source Kernel: [RQL Conduit (v2.0-PROD)](https://github.com/mohammadrehan1621/rql-conduit)
-> **Deterministic Zero-Cloud Multi-WAN Socket Multiplexing Engine with Bare-Metal Rust Kernel**  
-> Bonds multiple physical network interfaces (Fiber, Ethernet, 5G/LTE) directly on the host machine using unprivileged Winsock2 socket binding, continuous stochastic RTT jitter variance estimation, and a 4-tier safety chassis.
-
-* **Universal C-ABI Dynamic Library (`rql_conduit_core.dll` — 956 KB):** Compiled via `rustc 1.99.1` (`opt-level = 3`, `lto = "fat"`). Zero GC pauses, sub-50µs failover.
-* **Standalone Native CLI Daemon (`RQLConduit-Rust.exe` — 471 KB):** Zero external runtime dependencies.
-* **11/11 Formally Verified Mathematical Invariants:** 100% test pass rate in 1.08s.
-
----
-
-## 🎨 Visual AI Engineering: [VibeGraph](https://github.com/mohammadrehan1621/vibegraph)
+## 🎨 Open-Source Flagship: [VibeGraph](https://github.com/mohammadrehan1621/vibegraph)
 > **Visual Node Engine & Skill Compiler for AI Coding Agents**  
 > Wire 5 production pipelines (Website, Software, App, Content, and Automation) with `vibegraph-mcp` tool orchestration and instant Cloudflare Pages deployment.
 
