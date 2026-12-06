@@ -40,7 +40,7 @@
 
 </div>
 
-## 🎨 Open-Source Flagship: [VibeGraph](https://github.com/mohammadrehan1621/vibegraph)
+## ⚡ Open-Source Flagship: [VibeGraph](https://github.com/mohammadrehan1621/vibegraph)
 > **The Blueprint Before the Prompt — Visual Node Engine & Skill Compiler for AI Coding Agents**  
 > Stop AI coding agents from drifting or breaking working code. Wire your architecture visually and compile conflict-free AGENTS.md, .cursorrules, CLAUDE.md, and SKILL.md bundles in one click.
 
