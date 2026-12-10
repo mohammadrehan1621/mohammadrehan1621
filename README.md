@@ -40,6 +40,22 @@
 
 </div>
 
+## Rehan Quant Lab — RQL
+
+**Independent Research & Development Laboratory**
+
+Rehan Quant Lab is an independent, founder-led research and development laboratory based in Patna, Bihar, India.
+
+Our work focuses on artificial intelligence, computational engineering, deterministic verification systems, experimental software architectures, agentic systems and quantitative technologies.
+
+RQL integrates systematic research, experimental development, software engineering and commercial technology development, with an emphasis on reproducibility, evidence-based verification and continuous architectural improvement.
+
+Registered under Udyam with business activities including scientific research and experimental development in natural sciences and engineering (NIC 72100), computer programming and software publishing.
+
+**In God We Trust. All Others Must Bring Data.**
+
+---
+
 ## ⚡ Open-Source Flagship: [VibeGraph](https://github.com/mohammadrehan1621/vibegraph)
 > **The Blueprint Before the Prompt — Visual Node Engine & Skill Compiler for AI Coding Agents**  
 > Stop AI coding agents from drifting or breaking working code. Wire your architecture visually and compile conflict-free AGENTS.md, .cursorrules, CLAUDE.md, and SKILL.md bundles in one click.
